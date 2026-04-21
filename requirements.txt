@@ -1,0 +1,5 @@
+flask
+flask-cors
+facebook-wda
+tidevice
+logzero
